@@ -1,0 +1,24 @@
+{
+  "short_name": "KAI-X",
+  "name": "競輪AI KAI-X Ver.8.0",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "./index.html",
+  "display": "standalone",
+  "scope": "./",
+  "theme_color": "#f1f5f9",
+  "background_color": "#f8fafc",
+  "orientation": "portrait"
+}
